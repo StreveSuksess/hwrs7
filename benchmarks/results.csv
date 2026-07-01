@@ -1,0 +1,8 @@
+part,scenario,liveNodes,electionTimeoutMs,fsync,threads,totalOps,throughputOpsSec,avgMs,p50Ms,p95Ms,p99Ms,failoverMs
+A,5live,5,150-300,on,100,10000,49.1,1390.7,320,3722,30547,
+A,4live,4,150-300,on,100,10000,70.8,1092.7,323,1093,30462,
+A,3live,3,150-300,on,100,10000,66.7,1300.4,609,2586,20196,
+B,timeout150-300,5,150-300,on,100,10000,,,,,, 333
+B,timeout500-1000,5,500-1000,on,100,10000,,,,,, 654
+C,fsync-on,5,150-300,on,100,10000,57.7,1563.1,115,1011,31352,
+C,fsync-off,5,150-300,off,100,10000,60.6,814.9,42,3514,23920,
